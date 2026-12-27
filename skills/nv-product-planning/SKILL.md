@@ -13,6 +13,7 @@ description: Shape an idea or feature through product discovery, requirements, o
 
 - Identify the affected users, current pain, desired outcome, and why the problem matters now.
 - Compare meaningful options, including doing nothing, before settling on a solution.
+- If uncertainty could change the decision, identify the single question or low-cost experiment most likely to resolve it. Explain how different answers would change the choice.
 - Make value, constraints, risks, and reversibility visible. State what still needs validation; do not treat an explored idea as an approved requirement.
 
 ## Requirements

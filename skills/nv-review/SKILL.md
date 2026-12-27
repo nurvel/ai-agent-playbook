@@ -26,6 +26,8 @@ Apply only the criteria relevant to the request. A content review does not need 
 
 - Prioritize correctness and fitness for purpose, then scope and structure, then clarity and smaller polish.
 - Ground findings in specific evidence. Use file and line references for code, or a section, passage, or configuration key for other material.
+- For consequential proposals, challenge the weakest assumptions the decision depends on. Explain what would break if each proved false and name an observable early warning sign.
+- When failure would be costly, run a brief pre-mortem: assume the plan missed its goal, trace the most credible causes, and suggest a low-cost preventive step for each. Label scenarios as risks, not observed defects.
 - Explain the consequence and give a concrete improvement direction. Distinguish observed problems from assumptions and verification gaps.
 - Keep recommendations proportional. Do not require unrelated refactors, extra process, or personal style preferences without a material benefit.
 - Use checks that preserve the reviewed material. Report what was checked and any important limits; do not claim runtime or factual verification from inspection alone.
