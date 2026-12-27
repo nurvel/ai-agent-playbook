@@ -12,7 +12,7 @@ description: Plan technical implementation from existing code and agreed scope. 
 
 1. Inspect the relevant implementation, contracts, dependencies, and existing patterns. Separate verified facts from assumptions.
 2. Identify reusable components or utilities, affected layers, and compatibility constraints. Consult current documentation when library or framework behavior affects the decision.
-3. Compare alternatives where the choice matters. Recommend the smallest approach that meets acceptance and preserves existing architecture unless a change is justified.
+3. Compare alternatives where the choice matters. Recommend the smallest approach that meets acceptance and preserves existing architecture unless a change is justified. For a credible alternative, state what evidence or changed constraint would make it preferable and why.
 4. For implementation planning, order small, reviewable changes by dependency. Name files and contracts when they make the handoff actionable; avoid speculative file-by-file detail during discovery.
 5. Define proportionate verification: important behavior, realistic edge cases, relevant unit or integration tests, type checks, and manual checks. Explain what each check establishes.
 6. Separate required work, optional improvements, and out-of-scope observations. Expose unresolved risks and conditions that would require revisiting the plan.

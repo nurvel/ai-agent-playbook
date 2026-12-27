@@ -13,6 +13,7 @@ description: Prioritize initiatives, sequence milestones, and maintain roadmap o
 ## Priorities and milestones
 
 - Establish the objective, planning horizon, and known capacity constraints. Do not invent dates or estimates.
+- When the goal is clear but the sequence is not, work backward from the desired outcome. Trace necessary prerequisites until you reach a step that can start now, then present the milestones in execution order.
 - Sequence work by value, dependencies, risk reduction, and enablement. Explain meaningful priority changes and tradeoffs.
 - Give milestones a purpose, scope, and exit criteria. Distinguish committed work, the MVP cut, and later candidates.
 - Use Now / Next / Later when a more precise schedule is not supported by the available information.
