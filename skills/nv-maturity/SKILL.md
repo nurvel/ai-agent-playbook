@@ -34,6 +34,7 @@ Levels 2–5 build on earlier capabilities, not earlier limitations. Reward bett
 
 - Cite specific observations for the highest fully demonstrated level. Explain why it fits and what prevents the next level. Distinguish **not met** from **not verified**. If the next level is unknown, report a verified lower bound rather than an exact rating. If no level is supported, report **unassessed**, not 1.
 - Report independent dimensions separately. Do not average ordinal levels. Give an overall level only with an explicit rule justified by the decision, such as requiring every essential dimension to meet it.
+- Before recommending improvements, check the project's backlog and accepted decisions for work that already covers a gap or was deliberately deferred. Cite the relevant item or decision, preserve its status, and label only the uncovered part as a new suggestion. If records are unavailable, say coverage is unknown.
 - Recommend a practical **target** separately from the benchmark. Weigh user value and risk reduction against effort and ongoing maintenance. Staying at the current level is valid. Distinguish an agreed target from your recommendation.
 
 ## Report
